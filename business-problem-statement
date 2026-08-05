@@ -1,0 +1,17 @@
+--1. Count the number of customers by gender.
+--2. Count the number of customers by marital status.
+--3. Find customers who have made more than one claim.
+--4. Display all customers whose claim amount is greater than the average claim amount.
+--5. Find the top 10 customers with the highest claim amounts.
+--6. Calculate the total claim amount for each car make.
+--7. Find the average household income by education level.
+--8. Calculate the average claim amount by gender.
+--9. Find the number of customers in each coverage zone.
+--10. Identify the car model with the highest total claim amount.
+--11. Find the average claim frequency for each car use (Private vs Commercial).
+--12. Display the top 5 car brands with the highest average claim amount.
+--13. Rank customers based on claim amount using RANK().
+--14. Find the top customer in each coverage zone using ROW_NUMBER().
+--15. Calculate each customer's percentage contribution to the total claim amount.
+--16. Find customers whose household income is above the average household income of their education level.
+--17. Rank car makes by total claim amount using DENSE_RANK().
